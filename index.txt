@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ವೇದಗಳು | 4 ವೇದಗಳು + 18 ಪುರಾಣಗಳು — ಕನ್ನಡ Digital PDF Collection</title>
+  <meta name="description" content="ಸಂಪೂರ್ಣ 4 ವೇದಗಳು + 18 ಮಹಾಪುರಾಣಗಳು ಈಗ ಪ್ರೀಮಿಯಂ ಕನ್ನಡ Digital PDF ರೂಪದಲ್ಲಿ. Lifetime Access, Instant Download. ನಿಮ್ಮ Mobile, Tablet ಅಥವಾ Laptop ನಲ್ಲಿ ಸುಲಭವಾಗಿ ಓದಿ." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Noto Serif Kannada"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Noto Sans Kannada"', '"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FAF6EE',
+            ivory: '#F5EFE2',
+            saffron: '#E58A28',
+            'saffron-deep': '#D2601A',
+            gold: '#D9B05B',
+            'gold-bright': '#F3D27A',
+            maroon: '#56211A',
+            'maroon-deep': '#38130E',
+            ink: '#2E221D',
+            muted: '#EDE5D6',
+            'muted-foreground': '#6F5F56',
+            border: '#E5D5BC',
+            card: '#FFFDF9',
+            primary: '#D2601A',
+            secondary: '#56211A',
+            accent: '#D9B05B',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --cream: oklch(97.8% 0.018 85);
+      --ivory: oklch(96.5% 0.025 80);
+      --saffron: oklch(72% 0.18 55);
+      --saffron-deep: oklch(62% 0.21 45);
+      --gold: oklch(78% 0.14 80);
+      --gold-bright: oklch(86% 0.16 88);
+      --maroon: oklch(32% 0.12 25);
+      --maroon-deep: oklch(22% 0.09 22);
+      --ink: oklch(25% 0.04 40);
+      --gradient-divine: linear-gradient(135deg, #E58A28 0%, #D2601A 50%, #7C2D12 100%);
+      --gradient-gold: linear-gradient(135deg, #F3D27A 0%, #D9B05B 50%, #B8862D 100%);
+      --gradient-cream: radial-gradient(ellipse at top, #FFFDF8 0%, #F5EFE2 100%);
+      --gradient-temple: linear-gradient(180deg, #4E1C16 0%, #2D0F0B 100%);
+      --shadow-divine: 0 20px 60px -15px rgba(210, 96, 26, 0.35), 0 0 80px rgba(217, 176, 91, 0.22);
+      --shadow-gold: 0 10px 30px -10px rgba(210, 96, 26, 0.42);
+      --shadow-card: 0 4px 24px -8px rgba(78, 28, 22, 0.14);
+      --shadow-glow: 0 0 60px rgba(243, 210, 122, 0.45);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--gradient-cream);
+      color: #2E221D;
+      font-family: 'Noto Sans Kannada', 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      line-height: 1.52;
+    }
+
+    /* Kannada typography guardrails: crisp, balanced spacing with zero ottakshara overlap */
+    .kn-text {
+      letter-spacing: 0 !important;
+      line-height: 1.52;
+      word-break: break-word;
+    }
+
+    .kn-heading {
+      letter-spacing: 0 !important;
+      line-height: 1.32 !important;
+      word-break: break-word;
+    }
+
+    .kn-subhead {
+      letter-spacing: 0 !important;
+      line-height: 1.38 !important;
+    }
+
+    .kn-label {
+      letter-spacing: 0 !important;
+      line-height: 1.35 !important;
+    }
+
+    .bg-temple {
+      background: var(--gradient-temple);
+    }
+
+    .bg-divine {
+      background: var(--gradient-divine);
+    }
+
+    .bg-gold-gradient {
+      background: var(--gradient-gold);
+    }
+
+    .text-gold-gradient {
+      background: var(--gradient-gold);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      display: inline-block;
+      padding-top: 0.04em;
+      padding-bottom: 0.08em;
+    }
+
+    .shadow-divine {
+      box-shadow: var(--shadow-divine);
+    }
+
+    .shadow-gold {
+      box-shadow: var(--shadow-gold);
+    }
+
+    .shadow-card-soft {
+      box-shadow: var(--shadow-card);
+    }
+
+    .shadow-glow {
+      box-shadow: var(--shadow-glow);
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.55; transform: scale(1); }
+      50% { opacity: 0.95; transform: scale(1.06); }
+    }
+
+    @keyframes particleRise {
+      0% { opacity: 0; transform: translateY(0) scale(1); }
+      15% { opacity: 0.85; }
+      100% { opacity: 0; transform: translateY(-95vh) scale(0.35); }
+    }
+
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-120%) skewX(-20deg); }
+      100% { transform: translateX(220%) skewX(-20deg); }
+    }
+
+    .animate-float {
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .animate-glow {
+      animation: glowPulse 3.5s ease-in-out infinite;
+    }
+
+    .cta-btn {
+      position: relative;
+      overflow: hidden;
+      background: var(--gradient-divine);
+      box-shadow: var(--shadow-gold);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .cta-btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+      transform: translateX(-120%) skewX(-20deg);
+      animation: shimmerSweep 3.8s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 36px -8px rgba(210, 96, 26, 0.55);
+      filter: brightness(1.04);
+    }
+
+    .cta-btn:active {
+      transform: translateY(0);
+    }
+
+    .hero-particle {
+      position: absolute;
+      border-radius: 9999px;
+      background: radial-gradient(circle, #F3D27A 0%, rgba(243, 210, 122, 0) 70%);
+      pointer-events: none;
+      animation: particleRise linear infinite;
+    }
+
+    .sacred-divider {
+      height: 1px;
+      width: 8rem;
+      background: var(--gradient-gold);
+    }
+
+    .purana-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .purana-scroll::-webkit-scrollbar-track {
+      background: #F5EFE2;
+      border-radius: 9999px;
+    }
+    .purana-scroll::-webkit-scrollbar-thumb {
+      background: #D9B05B;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="bg-cream text-ink selection:bg-gold/30 selection:text-maroon-deep">
+
+  <main class="relative overflow-x-clip">
+
+    <!-- 0. STICKY TOP URGENCY BAR -->
+    <div class="sticky top-0 z-50 bg-maroon-deep text-cream shadow-divine border-b border-gold/30">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-3 gap-y-1 px-3 py-2.5 text-center">
+        <span class="kn-label inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-gold-bright">
+          <svg class="h-4 w-4 shrink-0 text-gold-bright" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/>
+          </svg>
+          ವಿಶೇಷ OFFER ಮುಗಿಯಲು ಬಾಕಿ:
+        </span>
+
+        <div class="inline-flex items-center gap-1.5 font-mono text-xs sm:text-sm font-bold tracking-wider text-gold-bright" aria-label="Offer countdown timer">
+          <span class="js-cd-hrs">03</span>
+          <span class="text-gold/80">:</span>
+          <span class="js-cd-min">59</span>
+          <span class="text-gold/80">:</span>
+          <span class="js-cd-sec">55</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1. HERO SECTION (Mobile: Title -> Image Immediately -> Details & CTA | Desktop: 2-Column) -->
+    <section class="relative overflow-hidden bg-temple text-cream">
+      <!-- Ambient radial temple glows -->
+      <div class="pointer-events-none absolute -top-24 left-1/2 h-[420px] w-[420px] -translate-x-1/2 rounded-full bg-saffron/20 blur-[110px] animate-glow"></div>
+      <div class="pointer-events-none absolute bottom-0 right-0 h-[340px] w-[340px] rounded-full bg-gold/15 blur-[100px]"></div>
+
+      <!-- Rising golden particles container -->
+      <div id="hero-particles" class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true"></div>
+
+      <div class="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-y-6 gap-x-10 px-4 pt-4 pb-12 sm:px-6 md:pt-8 md:pb-14 lg:grid-cols-12 lg:gap-x-12 lg:gap-y-4">
+
+        <!-- A. HERO BADGES + TITLE (Top on Mobile & Top-Left on Desktop) -->
+        <div class="lg:col-span-7 lg:col-start-1 lg:row-start-1 text-center lg:text-left lg:self-end">
+          <div class="flex items-center justify-center lg:justify-start">
+            <span class="kn-label inline-flex items-center gap-2 rounded-full border border-gold/45 bg-saffron/20 px-4 py-1.5 text-xs font-semibold text-gold-bright">
+              <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+              </svg>
+              ಕನ್ನಡ Edition (100% ಕನ್ನಡ PDF)
+            </span>
+          </div>
+
+          <h1 class="kn-heading mt-4 font-serif text-[2rem] font-bold text-cream sm:text-5xl lg:text-[3.2rem]">
+            <span class="block">ಸನಾತನ ಧರ್ಮದ</span>
+            <span class="block"><span class="text-gold-gradient">ಅಮೂಲ್ಯ ಜ್ಞಾನ,</span></span>
+            <span class="block">ಈಗ ನಿಮ್ಮ ಮನೆಯಲ್ಲೇ!</span>
+          </h1>
+        </div>
+
+        <!-- B. HERO POSTER IMAGE (Instantly after Title on Mobile | Right Column on Desktop) -->
+        <div class="lg:col-span-5 lg:col-start-8 lg:row-start-1 lg:row-span-2 flex justify-center">
+          <div class="relative w-full max-w-[350px] sm:max-w-[400px] lg:max-w-[430px]">
+            <div class="pointer-events-none absolute -inset-4 rounded-3xl bg-gold/20 blur-2xl animate-glow"></div>
+            <div class="relative overflow-hidden rounded-2xl border-2 border-gold/45 bg-maroon-deep shadow-divine">
+              <img
+                src="hero_kn.jpg"
+                alt="4 ವೇದಗಳು ಮತ್ತು 18 ಮಹಾಪುರಾಣಗಳು ಕನ್ನಡ ಡಿಜಿಟಲ್ PDF ಕಲೆಕ್ಷನ್ — ಋಗ್ವೇದ, ಯಜುರ್ವೇದ, ಸಾಮವೇದ, ಅಥರ್ವವೇದ ಮತ್ತು 18 ಪುರಾಣಗಳು"
+                class="w-full h-auto block object-cover"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- C. HERO SUBTITLE, CHECKLIST, CTA & TRUST BADGES (Below Image on Mobile | Bottom-Left on Desktop) -->
+        <div class="lg:col-span-7 lg:col-start-1 lg:row-start-2 text-center lg:text-left lg:self-start">
+          <p class="kn-text mx-auto max-w-xl text-[15px] text-cream/85 sm:text-lg lg:mx-0">
+            ಪವಿತ್ರ <strong class="font-semibold text-gold-bright">4 ವೇದಗಳು + 18 ಪುರಾಣಗಳು</strong> ಈಗ ಪ್ರೀಮಿಯಂ ಡಿಜಿಟಲ್ PDF ರೂಪದಲ್ಲಿ — <strong class="font-semibold text-gold-bright">ಕನ್ನಡ Edition</strong>. ಯಾವಾಗ ಬೇಕಾದರೂ, ಎಲ್ಲಿ ಬೇಕಾದರೂ, ನಿಮ್ಮ Mobile, Tablet ಅಥವಾ Laptop ನಲ್ಲಿ ಸುಲಭವಾಗಿ ಓದಿ.
+          </p>
+
+          <!-- 4 Hero Feature Checks -->
+          <ul class="mx-auto mt-6 grid max-w-xl grid-cols-1 gap-3.5 text-left sm:grid-cols-2 lg:mx-0">
+            <li class="flex items-start gap-3 text-sm text-cream/90">
+              <span class="mt-1 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="kn-text">ಪ್ರಾಚೀನ ಜ್ಞಾನ ಈಗ ಸಂಪೂರ್ಣ ಕನ್ನಡ PDF ನಲ್ಲಿ</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-cream/90">
+              <span class="mt-1 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="kn-text">Mobile, Tablet &amp; Laptop ನಲ್ಲಿ ಸುಲಭ Access</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-cream/90">
+              <span class="mt-1 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="kn-text">Lifetime Access — ಒಮ್ಮೆ ತಗೊಂಡ್ರೆ ಜೀವನಪೂರ್ತಿ ನಿಮ್ಮದೇ</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-cream/90">
+              <span class="mt-1 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="kn-text">Payment ಆದ ತಕ್ಷಣ Instant Download ಸಿಗುತ್ತೆ</span>
+            </li>
+          </ul>
+
+          <!-- CTA + Price Pill -->
+          <div class="mt-7 flex flex-col items-center gap-4 sm:flex-row sm:justify-center lg:justify-start">
+            <button type="button" data-open-checkout class="cta-btn kn-label inline-flex min-h-[54px] w-full sm:w-auto items-center justify-center gap-2 rounded-full px-7 py-3.5 text-base font-bold text-cream">
+              ಈಗಲೇ Instant Access ಪಡೆಯಿರಿ
+              <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+
+            <div class="inline-flex w-full sm:w-auto flex-col items-center sm:items-start justify-center rounded-2xl border border-gold/35 bg-maroon-deep/80 px-5 py-2.5 backdrop-blur-sm" style="font-family: 'Inter', system-ui, sans-serif;">
+              <div class="flex items-center gap-2.5">
+                <span class="text-2xl sm:text-[1.75rem] font-bold text-gold-bright leading-none tracking-tight">₹199</span>
+                <span class="text-sm font-medium text-cream/50 line-through leading-none">₹3,999</span>
+                <span class="inline-flex items-center rounded-full bg-gold-gradient px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-maroon-deep leading-none whitespace-nowrap">
+                  95% OFF
+                </span>
+              </div>
+              <p class="mt-1 text-[11px] font-medium text-cream/75 leading-tight">One-time &middot; Lifetime Access</p>
+            </div>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-cream/80 lg:justify-start">
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="h-4 w-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+              100% Secure Payment
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="h-4 w-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+              Instant Delivery
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="h-4 w-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z"/></svg>
+              Lifetime Access
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. WHAT'S INSIDE — 4 VEDAS + 18 PURANAS -->
+    <section id="whats-inside" class="relative py-14 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <!-- Section Header -->
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="kn-label text-xs font-semibold text-primary">WHAT'S INSIDE &middot; ಒಳಗೆ ಏನಿದೆ?</p>
+          <h2 class="kn-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl md:text-[2.6rem]">
+            ಪವಿತ್ರ ಗ್ರಂಥಗಳು — ಈಗ ಸುಲಭ ಕನ್ನಡ PDF ನಲ್ಲಿ!
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+          <p class="kn-text mt-5 text-[15px] text-muted-foreground sm:text-base">
+            ಭಾರತದ ಅತ್ಯಂತ ಪವಿತ್ರ ಗ್ರಂಥಗಳ Complete Digital Library — ಎಲ್ಲಾ 4 ವೇದಗಳು ಮತ್ತು 18 ಪುರಾಣಗಳು ಒಂದೇ Premium Collection ನಲ್ಲಿ.
+          </p>
+        </div>
+
+        <!-- 4 Vedas Grid -->
+        <div class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 sm:gap-5">
+          <div class="group rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all duration-300 hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-temple text-gold-bright shadow-sm">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+            </div>
+            <h3 class="kn-subhead mt-5 font-serif text-xl font-bold text-secondary">ಋಗ್ವೇದ (Rigveda)</h3>
+            <p class="kn-text mt-2 text-sm text-muted-foreground">
+              ಅತ್ಯಂತ ಪ್ರಾಚೀನ ವೇದ — ಪ್ರಕೃತಿಯ ದೈವಿಕ ಶಕ್ತಿಗಳಿಗೆ ಸಮರ್ಪಿತವಾದ ಸ್ತುತಿ ಮಂತ್ರಗಳು.
+            </p>
+          </div>
+
+          <div class="group rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all duration-300 hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-temple text-gold-bright shadow-sm">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/></svg>
+            </div>
+            <h3 class="kn-subhead mt-5 font-serif text-xl font-bold text-secondary">ಯಜುರ್ವೇದ (Yajurveda)</h3>
+            <p class="kn-text mt-2 text-sm text-muted-foreground">
+              ಯಜ್ಞದ ಪವಿತ್ರ ಮಂತ್ರಗಳು ಮತ್ತು ವಿಧಿವಿಧಾನಗಳು.
+            </p>
+          </div>
+
+          <div class="group rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all duration-300 hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-temple text-gold-bright shadow-sm">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </div>
+            <h3 class="kn-subhead mt-5 font-serif text-xl font-bold text-secondary">ಸಾಮವೇದ (Samaveda)</h3>
+            <p class="kn-text mt-2 text-sm text-muted-foreground">
+              ಸುಮಧುರ ರಾಗಗಳು ಮತ್ತು ಭಕ್ತಿ ಗಾಯನದ ಮಂತ್ರಗಳ ವೇದ.
+            </p>
+          </div>
+
+          <div class="group rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all duration-300 hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-temple text-gold-bright shadow-sm">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <h3 class="kn-subhead mt-5 font-serif text-xl font-bold text-secondary">ಅಥರ್ವವೇದ (Atharvaveda)</h3>
+            <p class="kn-text mt-2 text-sm text-muted-foreground">
+              ದೈನಂದಿನ ಜೀವನ, ಆರೋಗ್ಯ (ಚಿಕಿತ್ಸೆ) ಮತ್ತು ರಕ್ಷಣೆಗೆ ಮಾರ್ಗದರ್ಶನ ನೀಡುವ ಜ್ಞಾನ.
+            </p>
+          </div>
+        </div>
+
+        <!-- All 18 Sacred Puranas Block -->
+        <div class="mt-14 rounded-3xl border border-gold/35 bg-card p-5 shadow-card-soft sm:p-8 lg:p-10">
+          <div class="text-center">
+            <span class="inline-flex items-center rounded-full border border-gold/40 bg-ivory px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-primary">
+              All 18 Sacred Puranas
+            </span>
+            <h3 class="kn-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl">
+              ಸಂಪೂರ್ಣ 18 ಮಹಾಪುರಾಣಗಳ ಕನ್ನಡ Collection
+            </h3>
+            <p class="kn-text mx-auto mt-2 max-w-xl text-sm text-muted-foreground sm:text-base">
+              ದೇವರು, ಋಷಿಮುನಿಗಳು ಮತ್ತು ಧರ್ಮದ ಅದ್ಭುತ ಕಥೆಗಳು — ಎಲ್ಲಾ ಪುರಾಣಗಳು ಸುಲಭ ಕನ್ನಡ PDF ನಲ್ಲಿ.
+            </p>
+          </div>
+
+          <div class="mt-8 grid items-start gap-8 lg:grid-cols-12">
+            <!-- Left 3D Sacred Book -->
+            <div class="lg:col-span-4 flex flex-col items-center justify-center lg:sticky lg:top-24">
+              <div class="relative w-full max-w-[240px] sm:max-w-[300px]">
+                <div class="pointer-events-none absolute inset-4 rounded-full bg-gold/25 blur-3xl animate-glow"></div>
+                <img
+                  src="book_om.png"
+                  alt="ಪವಿತ್ರ ಓಂ ಚಿಹ್ನೆಯ ಮಹಾಪುರಾಣ ಗ್ರಂಥ"
+                  class="relative mx-auto w-full h-auto animate-float drop-shadow-2xl"
+                />
+              </div>
+              <div class="kn-label mt-4 inline-flex items-center gap-2 rounded-full border border-border bg-ivory px-4 py-1.5 text-xs font-semibold text-secondary">
+                <span class="h-2 w-2 rounded-full bg-primary"></span>
+                18 Complete ಮಹಾಪುರಾಣಗಳು &middot; ಕನ್ನಡ PDF
+              </div>
+            </div>
+
+            <!-- Right 18 Puranas Table -->
+            <div class="lg:col-span-8">
+              <div class="overflow-hidden rounded-2xl border border-border bg-cream/60">
+                <div class="hidden sm:grid sm:grid-cols-12 bg-temple px-4 py-3 text-xs font-semibold text-gold-bright">
+                  <div class="col-span-1">#</div>
+                  <div class="col-span-4 kn-label">ಪುರಾಣ (Purana)</div>
+                  <div class="col-span-7 kn-label">ಇದರಲ್ಲಿ ಏನು ತಿಳಿಯುತ್ತೀರಿ</div>
+                </div>
+                <div id="puranas-list" class="divide-y divide-border/80">
+                  <!-- Populated cleanly via JS -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WHY THIS COLLECTION -->
+    <section class="relative bg-muted/45 py-14 sm:py-20 md:py-24 border-y border-border/60">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Why This Collection</p>
+          <h2 class="kn-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl md:text-[2.6rem]">
+            ಬರೀ ಪುಸ್ತಕ ಅಲ್ಲ — ಜೀವನಕ್ಕೆ ದಾರಿ ತೋರುವ ಜ್ಞಾನ!
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+          <p class="kn-text mt-5 text-[15px] text-muted-foreground sm:text-base">
+            ಸಾವಿರಾರು ವರ್ಷಗಳಿಂದ ನಮ್ಮ ಭಾರತೀಯ ಸಂಸ್ಕೃತಿಯನ್ನು ಬೆಳಗಿಸಿದ ಅಮೂಲ್ಯ ಜ್ಞಾನದ ಜೊತೆ ಮತ್ತೆ ಕನೆಕ್ಟ್ ಆಗಿ.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 sm:gap-5">
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-11 w-11 place-items-center rounded-xl bg-saffron/15 text-primary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            </div>
+            <h3 class="kn-subhead mt-4 font-serif text-xl font-bold text-secondary">ಪ್ರಾಚೀನ ಹಿಂದೂ ಜ್ಞಾನ ತಿಳಿಯಿರಿ</h3>
+            <p class="kn-text mt-2 text-sm text-muted-foreground">ಋಷಿಮುನಿಗಳ ಮೂಲ ಬೋಧನೆಗಳು ಈಗ ಸುಲಭವಾಗಿ ಅರ್ಥವಾಗುವ ಕನ್ನಡದಲ್ಲಿ.</p>
+          </div>
+
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-11 w-11 place-items-center rounded-xl bg-saffron/15 text-primary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+            </div>
+            <h3 class="kn-subhead mt-4 font-serif text-xl font-bold text-secondary">ಮರೆತುಹೋದ ಜ್ಞಾನ ಕಲಿಯಿರಿ</h3>
+            <p class="kn-text mt-2 text-sm text-muted-foreground">ಇಂದಿನ ಕಾಲದಲ್ಲಿ ಸುಲಭವಾಗಿ ಸಿಗದ ಅಪರೂಪದ ಆಧ್ಯಾತ್ಮಿಕ ವಿಷಯಗಳು.</p>
+          </div>
+
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-11 w-11 place-items-center rounded-xl bg-saffron/15 text-primary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
+            </div>
+            <h3 class="kn-subhead mt-4 font-serif text-xl font-bold text-secondary">ಧರ್ಮ ಮತ್ತು ಕರ್ಮದ ಅರ್ಥ</h3>
+            <p class="kn-text mt-2 text-sm text-muted-foreground">ಸಾರ್ಥಕ ಜೀವನ ನಡೆಸಲು ದಾರಿ ತೋರುವ ಶಾಶ್ವತ ತತ್ವಗಳು.</p>
+          </div>
+
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-11 w-11 place-items-center rounded-xl bg-saffron/15 text-primary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></svg>
+            </div>
+            <h3 class="kn-subhead mt-4 font-serif text-xl font-bold text-secondary">ದೇವರು &amp; ಋಷಿಗಳ ಪವಿತ್ರ ಕಥೆಗಳು</h3>
+            <p class="kn-text mt-2 text-sm text-muted-foreground">ಮನಸ್ಸಿಗೆ ಶಾಂತಿ ಮತ್ತು ಪ್ರೇರಣೆ ನೀಡುವ ಪುರಾಣ ಕಥೆಗಳು.</p>
+          </div>
+
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-11 w-11 place-items-center rounded-xl bg-saffron/15 text-primary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+            </div>
+            <h3 class="kn-subhead mt-4 font-serif text-xl font-bold text-secondary">ಆಧ್ಯಾತ್ಮಿಕ ಅರಿವು ಹೆಚ್ಚಿಸಿಕೊಳ್ಳಿ</h3>
+            <p class="kn-text mt-2 text-sm text-muted-foreground">ಪ್ರತಿದಿನ ಸ್ವಲ್ಪ ಓದಿದ್ರೂ ಮನಸ್ಸಿಗೆ ನೆಮ್ಮದಿ ಮತ್ತು ಭಕ್ತಿ ಬೆಳೆಯುತ್ತೆ.</p>
+          </div>
+
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-11 w-11 place-items-center rounded-xl bg-saffron/15 text-primary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </div>
+            <h3 class="kn-subhead mt-4 font-serif text-xl font-bold text-secondary">Daily ಪೂಜೆ &amp; ಭಕ್ತಿಗೆ ಬೆಸ್ಟ್</h3>
+            <p class="kn-text mt-2 text-sm text-muted-foreground">ಪೂಜೆ, ಧ್ಯಾನ ಮತ್ತು ಕುಟುಂಬದ ಜೊತೆ ಓದಲು ಸೂಕ್ತ Collection.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FREE BONUSES -->
+    <section class="relative overflow-hidden py-14 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Free Bonuses</p>
+          <h2 class="kn-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl md:text-[2.6rem]">
+            3 Premium Bonus Ebooks — ಸಂಪೂರ್ಣ ಉಚಿತ!
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+          <p class="kn-text mt-5 text-[15px] text-muted-foreground sm:text-base">
+            ಇವತ್ತಿನ Order ಜೊತೆ ₹1,500 ಮೌಲ್ಯದ 3 ಕನ್ನಡ Bonus Ebooks 100% Free.
+          </p>
+        </div>
+
+        <div class="mt-10 grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
+          <!-- Bonus Books Image -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="relative w-full max-w-[300px] sm:max-w-[350px]">
+              <div class="pointer-events-none absolute inset-4 rounded-full bg-gold/25 blur-3xl animate-glow"></div>
+              <img
+                src="bonus_kn.jpg"
+                alt="3 ಉಚಿತ ಕನ್ನಡ ಬೋನಸ್ ಇ-ಬುಕ್ಸ್: ಆಯುರ್ವೇದ ರಹಸ್ಯಗಳು, ವಾಸ್ತು ಶಾಸ್ತ್ರ ಮತ್ತು ಧ್ಯಾನ ಮತ್ತು ಮಂತ್ರ"
+                class="relative mx-auto w-full h-auto rounded-2xl animate-float drop-shadow-2xl"
+              />
+            </div>
+          </div>
+
+          <!-- 3 Numbered Bonus Cards -->
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex items-start gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft transition-all hover:border-gold">
+              <div class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gold-gradient font-serif text-lg font-bold text-maroon-deep shadow-sm">
+                1
+              </div>
+              <div>
+                <h3 class="kn-subhead font-serif text-lg sm:text-xl font-bold text-secondary">ಆಯುರ್ವೇದ ರಹಸ್ಯಗಳು (Ayurveda Secrets)</h3>
+                <p class="kn-text mt-1 text-sm text-muted-foreground">ಇಂದಿನ ಜೀವನಶೈಲಿಗೆ ಉಪಯುಕ್ತ ಪ್ರಾಚೀನ ಆರೋಗ್ಯ ಟಿಪ್ಸ್ ಮತ್ತು ಪರಿಹಾರಗಳು.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft transition-all hover:border-gold">
+              <div class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gold-gradient font-serif text-lg font-bold text-maroon-deep shadow-sm">
+                2
+              </div>
+              <div>
+                <h3 class="kn-subhead font-serif text-lg sm:text-xl font-bold text-secondary">ವಾಸ್ತು ಶಾಸ್ತ್ರ Guide (Vastu Shastra)</h3>
+                <p class="kn-text mt-1 text-sm text-muted-foreground">ಮನೆಯಲ್ಲಿ ಪಾಸಿಟಿವ್ ಎನರ್ಜಿ, ಶಾಂತಿ ಮತ್ತು ಸಮೃದ್ಧಿಗಾಗಿ ಸರಳ ವಾಸ್ತು ನಿಯಮಗಳು.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft transition-all hover:border-gold">
+              <div class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gold-gradient font-serif text-lg font-bold text-maroon-deep shadow-sm">
+                3
+              </div>
+              <div>
+                <h3 class="kn-subhead font-serif text-lg sm:text-xl font-bold text-secondary">ಧ್ಯಾನ ಮತ್ತು ಮಂತ್ರ Guide (Meditation &amp; Mantra)</h3>
+                <p class="kn-text mt-1 text-sm text-muted-foreground">ಮನಸ್ಸಿನ ಶಾಂತಿ ಮತ್ತು ಏಕಾಗ್ರತೆಗೆ ಶಕ್ತಿಶಾಲಿ ಧ್ಯಾನ ಹಾಗೂ ಮಂತ್ರ ಅಭ್ಯಾಸಗಳು.</p>
+              </div>
+            </div>
+
+            <div class="rounded-2xl border border-gold/50 bg-temple px-5 py-4 text-center sm:flex sm:items-center sm:justify-between sm:text-left shadow-card-soft">
+              <div>
+                <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-gold">Bonus Value</p>
+                <p class="kn-subhead mt-1 font-serif text-xl font-bold text-cream sm:text-2xl">₹1,500 ಮೌಲ್ಯ — ಇವತ್ತು ನಿಮಗೆ Free!</p>
+              </div>
+              <button type="button" data-open-checkout class="kn-label mt-3 sm:mt-0 inline-flex min-h-[44px] items-center justify-center rounded-full bg-gold-gradient px-5 py-2.5 text-xs font-bold text-maroon-deep transition-transform hover:scale-105">
+                Free Bonuses ಪಡೆಯಿರಿ
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MADE FOR YOU -->
+    <section class="bg-muted/45 py-14 sm:py-20 md:py-24 border-y border-border/60">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Made For You</p>
+          <h2 class="kn-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl md:text-[2.6rem]">
+            ಈ Collection ಯಾರಿಗೆ ತುಂಬಾ ಉಪಯುಕ್ತ?
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="flex items-center gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/20 text-secondary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+            </span>
+            <span class="kn-subhead font-serif text-base sm:text-lg font-bold text-secondary">ಆಧ್ಯಾತ್ಮಿಕ ಆಸಕ್ತರು (Spiritual Seekers)</span>
+          </div>
+
+          <div class="flex items-center gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/20 text-secondary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/></svg>
+            </span>
+            <span class="kn-subhead font-serif text-base sm:text-lg font-bold text-secondary">ದೇವರ ಭಕ್ತರು (Devotees)</span>
+          </div>
+
+          <div class="flex items-center gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/20 text-secondary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </span>
+            <span class="kn-subhead font-serif text-base sm:text-lg font-bold text-secondary">ಮಕ್ಕಳಿಗೆ ಸಂಸ್ಕೃತಿ ಕಲಿಸುವ Parents</span>
+          </div>
+
+          <div class="flex items-center gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/20 text-secondary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </span>
+            <span class="kn-subhead font-serif text-base sm:text-lg font-bold text-secondary">ದೇವಸ್ಥಾನ &amp; ಭಕ್ತಿ ಮಾರ್ಗದವರು</span>
+          </div>
+
+          <div class="flex items-center gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/20 text-secondary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M2 12h2"/><path d="M20 12h2"/></svg>
+            </span>
+            <span class="kn-subhead font-serif text-base sm:text-lg font-bold text-secondary">Yoga &amp; Meditation ಮಾಡುವವರು</span>
+          </div>
+
+          <div class="flex items-center gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/20 text-secondary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </span>
+            <span class="kn-subhead font-serif text-base sm:text-lg font-bold text-secondary">ಭಾರತೀಯ ಸಂಸ್ಕೃತಿ ಪ್ರೇಮಿಗಳು</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. READ ANYWHERE -->
+    <section class="py-14 sm:py-20 md:py-24">
+      <div class="mx-auto grid max-w-6xl items-center gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10">
+        <div class="lg:col-span-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Read Anywhere</p>
+          <h2 class="kn-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl md:text-[2.6rem]">
+            ಯಾವಾಗ ಬೇಕಾದರೂ, ಯಾವ Device ನಲ್ಲಾದರೂ ಓದಿ!
+          </h2>
+          <div class="sacred-divider mt-5"></div>
+          <p class="kn-text mt-5 text-[15px] text-muted-foreground sm:text-base">
+            ನಿಮ್ಮ Phone, Tablet ಮತ್ತು Laptop ನಲ್ಲಿ ತುಂಬಾ ಕ್ಲಿಯರ್ ಆಗಿ ಓಪನ್ ಆಗುವ ಪ್ರೀಮಿಯಂ ಕನ್ನಡ PDF. ಯಾವುದೇ Extra App ಬೇಕಿಲ್ಲ, Monthly Subscription ಇಲ್ಲ — ಒಮ್ಮೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿಕೊಂಡ್ರೆ ಯಾವಾಗ್ಲೂ ನಿಮ್ಮ ಜೊತೆ ಇರುತ್ತೆ.
+          </p>
+
+          <ul class="mt-6 space-y-3.5">
+            <li class="flex items-start gap-3 text-sm font-medium text-ink">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-saffron/15 text-primary">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="kn-text">Payment ಆದ ತಕ್ಷಣ Instant PDF Access</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm font-medium text-ink">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-saffron/15 text-primary">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="kn-text">Mobile, Tablet &amp; Laptop Friendly</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm font-medium text-ink">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-saffron/15 text-primary">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="kn-text">Lifetime Access — ಯಾವಾಗ ಬೇಕಾದರೂ Download ಮಾಡಿ</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm font-medium text-ink">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-saffron/15 text-primary">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="kn-text">High-Quality, ಸುಲಭವಾಗಿ ಓದುವ ಕನ್ನಡ Formatting</span>
+            </li>
+          </ul>
+
+          <div class="mt-7">
+            <button type="button" data-open-checkout class="cta-btn kn-label inline-flex min-h-[52px] w-full sm:w-auto items-center justify-center gap-2 rounded-full px-8 py-3.5 text-base font-bold text-cream">
+              ಈಗಲೇ Instant Access ಪಡೆಯಿರಿ
+              <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="overflow-hidden rounded-3xl border border-gold/40 bg-card shadow-divine">
+            <img
+              src="devices_kn.jpg"
+              alt="ಮೊಬೈಲ್, ಟ್ಯಾಬ್ಲೆಟ್ ಮತ್ತು ಲ್ಯಾಪ್‌ಟಾಪ್‌ನಲ್ಲಿ ಕನ್ನಡ ವೇದ-ಪುರಾಣ PDF ಓದುವ ನೋಟ"
+              class="w-full h-auto block object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LOVED BY DEVOTEES (TESTIMONIALS WITH CENTERED KARNATAKA PORTRAITS & RATINGS) -->
+    <section class="relative overflow-hidden bg-temple py-14 text-cream sm:py-20 md:py-24">
+      <div class="pointer-events-none absolute -top-20 right-0 h-80 w-80 rounded-full bg-gold/15 blur-[100px]"></div>
+      <div class="relative mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gold">Loved by Devotees</p>
+          <h2 class="kn-heading mt-3 font-serif text-2xl font-bold text-cream sm:text-4xl md:text-[2.6rem]">
+            ಓದುಗರ ಅನುಭವ ಮತ್ತು ಅಭಿಪ್ರಾಯಗಳು
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+          <!-- Overall Rating Pill -->
+          <div class="kn-label mt-5 inline-flex flex-wrap items-center justify-center gap-2 rounded-full border border-gold/35 bg-maroon-deep/70 px-5 py-2 text-xs sm:text-sm text-cream/90">
+            <span class="flex items-center gap-0.5 text-base text-gold-bright" aria-label="4.9 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span class="font-bold text-gold-bright">4.9 / 5.0</span>
+            <span class="text-cream/40">&middot;</span>
+            <span>ಕರ್ನಾಟಕದ 12,000+ ಓದುಗರ ಮೆಚ್ಚುಗೆ</span>
+          </div>
+        </div>
+
+        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="flex flex-col justify-between rounded-2xl border border-cream/15 bg-cream/5 p-5 sm:p-6 backdrop-blur-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex gap-0.5 text-base text-gold-bright" aria-label="5 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                </div>
+                <span class="rounded-full bg-gold/15 px-2 py-0.5 font-mono text-[11px] font-bold text-gold-bright">5.0</span>
+              </div>
+              <p class="kn-text mt-3 text-sm text-cream/90">
+                "ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ಸ್ವಲ್ಪ ವೇದ-ಪುರಾಣ ಓದೋ ಅಭ್ಯಾಸ ಶುರುವಾಗಿದೆ. ಕನ್ನಡದಲ್ಲಿ ತುಂಬಾ ಸರಳವಾಗಿ ಅರ್ಥ ಆಗೋ ತರ ಇದೆ, ಮನಸ್ಸಿಗೆ ತುಂಬಾ ನೆಮ್ಮದಿ ಸಿಗುತ್ತೆ."
+              </p>
+            </div>
+            <div class="mt-5 flex items-center gap-3 border-t border-cream/15 pt-4">
+              <img
+                src="avatar_ramesh.jpg"
+                alt="ರಮೇಶ್ ಕುಲಕರ್ಣಿ — ಬೆಂಗಳೂರು"
+                class="h-11 w-11 shrink-0 rounded-full border border-gold/60 object-cover shadow-sm"
+              />
+              <div class="min-w-0">
+                <p class="kn-label text-sm font-semibold text-cream">ರಮೇಶ್ ಕುಲಕರ್ಣಿ</p>
+                <p class="kn-label text-xs text-cream/65">ಬೆಂಗಳೂರು, ಕರ್ನಾಟಕ</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col justify-between rounded-2xl border border-cream/15 bg-cream/5 p-5 sm:p-6 backdrop-blur-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex gap-0.5 text-base text-gold-bright" aria-label="5 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                </div>
+                <span class="rounded-full bg-gold/15 px-2 py-0.5 font-mono text-[11px] font-bold text-gold-bright">5.0</span>
+              </div>
+              <p class="kn-text mt-3 text-sm text-cream/90">
+                "PDF ತುಂಬಾ ನೀಟ್ ಆಗಿ ಫಾರ್ಮ್ಯಾಟ್ ಮಾಡಿದ್ದಾರೆ. ನನ್ನ ಮಕ್ಕಳಿಗೂ ಪುರಾಣದ ಕಥೆಗಳನ್ನು ಕನ್ನಡದಲ್ಲಿ ಹೇಳಿಕೊಡೋಕೆ ತುಂಬಾ ಹೆಲ್ಪ್ ಆಗಿದೆ."
+              </p>
+            </div>
+            <div class="mt-5 flex items-center gap-3 border-t border-cream/15 pt-4">
+              <img
+                src="avatar_priya.jpg"
+                alt="ಪ್ರಿಯಾ ಹೆಗ್ಡೆ — ಮೈಸೂರು"
+                class="h-11 w-11 shrink-0 rounded-full border border-gold/60 object-cover shadow-sm"
+              />
+              <div class="min-w-0">
+                <p class="kn-label text-sm font-semibold text-cream">ಪ್ರಿಯಾ ಹೆಗ್ಡೆ</p>
+                <p class="kn-label text-xs text-cream/65">ಮೈಸೂರು, ಕರ್ನಾಟಕ</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col justify-between rounded-2xl border border-cream/15 bg-cream/5 p-5 sm:p-6 backdrop-blur-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex gap-0.5 text-base text-gold-bright" aria-label="5 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                </div>
+                <span class="rounded-full bg-gold/15 px-2 py-0.5 font-mono text-[11px] font-bold text-gold-bright">5.0</span>
+              </div>
+              <p class="kn-text mt-3 text-sm text-cream/90">
+                "₹199 ಕ್ಕೆ Lifetime Access ಅಂದ್ರೆ ನಿಜವಾಗ್ಲೂ ಸೂಪರ್ ಡೀಲ್. ಜೊತೆಗೆ ಸಿಕ್ಕಿದ 3 Free Bonus Ebooks ಕೂಡ ತುಂಬಾ ಉಪಯುಕ್ತವಾಗಿವೆ."
+              </p>
+            </div>
+            <div class="mt-5 flex items-center gap-3 border-t border-cream/15 pt-4">
+              <img
+                src="avatar_mahesh.jpg"
+                alt="ಮಹೇಶ್ ಗೌಡ — ಮಂಗಳೂರು"
+                class="h-11 w-11 shrink-0 rounded-full border border-gold/60 object-cover shadow-sm"
+              />
+              <div class="min-w-0">
+                <p class="kn-label text-sm font-semibold text-cream">ಮಹೇಶ್ ಗೌಡ</p>
+                <p class="kn-label text-xs text-cream/65">ಮಂಗಳೂರು, ಕರ್ನಾಟಕ</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col justify-between rounded-2xl border border-cream/15 bg-cream/5 p-5 sm:p-6 backdrop-blur-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex gap-0.5 text-base text-gold-bright" aria-label="5 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                </div>
+                <span class="rounded-full bg-gold/15 px-2 py-0.5 font-mono text-[11px] font-bold text-gold-bright">5.0</span>
+              </div>
+              <p class="kn-text mt-3 text-sm text-cream/90">
+                "ಟ್ರಾವೆಲ್ ಮಾಡುವಾಗ ಫೋನ್‌ನಲ್ಲಿ ಆರಾಮಾಗಿ ಓದ್ತೀನಿ. ಇಷ್ಟು ದೊಡ್ಡ ಜ್ಞಾನ ಭಂಡಾರ ನಮ್ಮ ಪಾಕೆಟ್‌ನಲ್ಲಿ ಇರೋ ಹಾಗೆ ಫೀಲ್ ಆಗುತ್ತೆ. Highly recommended!"
+              </p>
+            </div>
+            <div class="mt-5 flex items-center gap-3 border-t border-cream/15 pt-4">
+              <img
+                src="avatar_anjali.jpg"
+                alt="ಅಂಜಲಿ ದೇಶಪಾಂಡೆ — ಹುಬ್ಬಳ್ಳಿ"
+                class="h-11 w-11 shrink-0 rounded-full border border-gold/60 object-cover shadow-sm"
+              />
+              <div class="min-w-0">
+                <p class="kn-label text-sm font-semibold text-cream">ಅಂಜಲಿ ದೇಶಪಾಂಡೆ</p>
+                <p class="kn-label text-xs text-cream/65">ಹುಬ್ಬಳ್ಳಿ, ಕರ್ನಾಟಕ</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. TODAY'S OFFER (PRICING STACK) -->
+    <section id="offer" class="py-14 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6">
+        <div class="text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Today's Offer</p>
+          <h2 class="kn-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl md:text-[2.6rem]">
+            ಅಮೂಲ್ಯ ಗ್ರಂಥ ಭಂಡಾರ — ವಿಶೇಷ ಆಫರ್ ಬೆಲೆಯಲ್ಲಿ!
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+          <p class="kn-text mt-5 text-[15px] text-muted-foreground sm:text-base">
+            ಒಮ್ಮೆ ಮಾತ್ರ Payment. ಜೀವನಪೂರ್ತಿ ನಿಮ್ಮದೇ. ಯಾವುದೇ Subscription ಅಥವಾ Hidden Fees ಇಲ್ಲ.
+          </p>
+        </div>
+
+        <div class="mt-9 overflow-hidden rounded-3xl border-2 border-gold/60 bg-card shadow-divine">
+          <div class="bg-temple px-5 py-3.5 text-center">
+            <span class="kn-label text-xs sm:text-sm font-bold text-gold-bright">
+              &#10022; LIMITED TIME — ಇವತ್ತು ಮಾತ್ರ &#10022;
+            </span>
+          </div>
+
+          <div class="p-5 sm:p-10">
+            <div class="divide-y divide-border text-sm sm:text-base">
+              <div class="flex items-center justify-between gap-4 py-3.5">
+                <span class="kn-text font-medium text-ink">4 ವೇದಗಳು Complete ಕನ್ನಡ Collection</span>
+                <span class="shrink-0 font-semibold text-muted-foreground">₹999</span>
+              </div>
+              <div class="flex items-center justify-between gap-4 py-3.5">
+                <span class="kn-text font-medium text-ink">18 ಮಹಾಪುರಾಣಗಳು ಕನ್ನಡ Library</span>
+                <span class="shrink-0 font-semibold text-muted-foreground">₹1,500</span>
+              </div>
+              <div class="flex items-center justify-between gap-4 py-3.5">
+                <span class="kn-text font-medium text-ink">3 Free Bonus ಕನ್ನಡ Ebooks</span>
+                <span class="shrink-0 font-semibold text-muted-foreground">₹1,500</span>
+              </div>
+              <div class="flex items-center justify-between gap-4 py-4 font-bold text-secondary">
+                <span class="kn-label">Total Value (ಒಟ್ಟು ಮೌಲ್ಯ)</span>
+                <span class="shrink-0 text-lg line-through text-muted-foreground">₹3,999</span>
+              </div>
+            </div>
+
+            <div class="mt-6 rounded-2xl border border-gold/40 bg-ivory/80 p-6 text-center">
+              <p class="kn-label text-xs font-bold text-primary">TODAY ONLY &middot; ಇವತ್ತು ಮಾತ್ರ</p>
+              <p class="mt-2 font-serif text-6xl font-bold text-secondary sm:text-7xl leading-none">₹199</p>
+              <p class="kn-label mt-3 inline-flex items-center rounded-full bg-saffron/15 px-4 py-1.5 text-xs font-bold text-primary">
+                ನೀವು ₹3,800 ಉಳಿಸುತ್ತೀರಿ (95% OFF)
+              </p>
+            </div>
+
+            <button type="button" data-open-checkout class="cta-btn kn-label mt-7 flex min-h-[54px] w-full items-center justify-center gap-2 rounded-full px-6 py-4 text-base font-bold text-cream sm:text-lg">
+              ಹೌದು! ನನಗೆ ಈ ಕನ್ನಡ Collection ಬೇಕು
+              <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+
+            <p class="mt-4 text-center text-xs text-muted-foreground">
+              100% Secure Payment &middot; Instant Download &middot; Lifetime Access
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FINAL EMOTIONAL CTA -->
+    <section class="relative overflow-hidden bg-temple py-16 text-cream md:py-24">
+      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(243,210,122,0.14),transparent_65%)]"></div>
+      <div class="relative mx-auto max-w-3xl px-4 text-center sm:px-6">
+        <h2 class="kn-heading font-serif text-3xl font-bold text-cream sm:text-5xl">
+          <span class="block">ನಮ್ಮ ಪೂರ್ವಜರ ಜ್ಞಾನವನ್ನು</span>
+          <span class="block"><span class="text-gold-gradient">ಇಂದೇ ನಿಮ್ಮದಾಗಿಸಿಕೊಳ್ಳಿ!</span></span>
+        </h2>
+        <p class="kn-text mx-auto mt-5 max-w-xl text-[15px] text-cream/85 sm:text-lg">
+          ಇವತ್ತೇ ನಿಮ್ಮ ಆಧ್ಯಾತ್ಮಿಕ ಪಯಣ ಶುರು ಮಾಡಿ. ಎಲ್ಲಿ ಹೋದರೂ ಈ ಪವಿತ್ರ ಕನ್ನಡ ಗ್ರಂಥಗಳು ಜೀವನಪೂರ್ತಿ ನಿಮ್ಮ ಜೊತೆ ಇರಲಿ.
+        </p>
+
+        <!-- Large Countdown -->
+        <div class="mt-8 flex items-center justify-center gap-3">
+          <div class="flex min-w-[68px] flex-col items-center rounded-2xl border border-gold/30 bg-maroon-deep/90 px-4 py-3 shadow-inner">
+            <span class="font-mono text-2xl font-bold text-gold-bright sm:text-3xl js-cd-hrs">03</span>
+            <span class="mt-1 text-[10px] font-semibold uppercase tracking-widest text-cream/60">Hrs</span>
+          </div>
+          <span class="text-2xl font-bold text-gold">:</span>
+          <div class="flex min-w-[68px] flex-col items-center rounded-2xl border border-gold/30 bg-maroon-deep/90 px-4 py-3 shadow-inner">
+            <span class="font-mono text-2xl font-bold text-gold-bright sm:text-3xl js-cd-min">59</span>
+            <span class="mt-1 text-[10px] font-semibold uppercase tracking-widest text-cream/60">Min</span>
+          </div>
+          <span class="text-2xl font-bold text-gold">:</span>
+          <div class="flex min-w-[68px] flex-col items-center rounded-2xl border border-gold/30 bg-maroon-deep/90 px-4 py-3 shadow-inner">
+            <span class="font-mono text-2xl font-bold text-gold-bright sm:text-3xl js-cd-sec">55</span>
+            <span class="mt-1 text-[10px] font-semibold uppercase tracking-widest text-cream/60">Sec</span>
+          </div>
+        </div>
+
+        <div class="mt-8">
+          <button type="button" data-open-checkout class="cta-btn kn-label inline-flex min-h-[54px] w-full sm:w-auto items-center justify-center gap-2 rounded-full px-10 py-4 text-base font-bold text-cream sm:text-lg">
+            ಈಗಲೇ Download ಮಾಡಿ
+            <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+          </button>
+          <p class="mt-4 text-xs text-cream/70">
+            Instant Access &middot; Mobile Friendly &middot; One-time Payment
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. FAQ SECTION -->
+    <section id="faq" class="py-14 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6">
+        <div class="text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">FAQ</p>
+          <h2 class="kn-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl md:text-[2.6rem]">
+            ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಗಳು
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+        </div>
+
+        <div id="faq-list" class="mt-10 space-y-3">
+          <!-- Populated interactively via JS -->
+        </div>
+
+        <div class="mt-10 text-center">
+          <button type="button" data-open-checkout class="cta-btn kn-label inline-flex min-h-[54px] w-full sm:w-auto items-center justify-center gap-2 rounded-full px-9 py-4 text-base font-bold text-cream">
+            ಈಗಲೇ Instant Access ಪಡೆಯಿರಿ — ₹199
+          </button>
+          <p class="kn-text mt-5 text-sm text-muted-foreground">
+            ಸಹಾಯ ಬೇಕೇ? ನಮಗೆ Email ಮಾಡಿ:
+            <a href="mailto:vathss@gmail.com" class="font-semibold text-primary underline-offset-4 hover:underline">
+              vathss@gmail.com
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FOOTER -->
+    <footer class="border-t border-border bg-muted/45 py-10 text-center">
+      <div class="mx-auto max-w-4xl px-4">
+        <p class="kn-subhead font-serif text-2xl font-bold text-secondary">ॐ ಸತ್ಯಮೇವ ಜಯತೇ</p>
+        <p class="mt-2 text-xs text-muted-foreground">
+          Support: <a href="mailto:vathss@gmail.com" class="font-medium text-primary hover:underline">vathss@gmail.com</a>
+        </p>
+        <p class="mt-2 text-xs text-muted-foreground">
+          &copy; 2026 Vedas Kannada. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Spacer for fixed bottom bar -->
+    <div class="h-24"></div>
+
+    <!-- 12. LIVE SOCIAL PROOF POPUP TOAST -->
+    <div
+      id="social-proof-toast"
+      role="status"
+      aria-live="polite"
+      class="fixed inset-x-3 bottom-[82px] z-40 mx-auto max-w-[330px] transition-all duration-500 translate-y-4 opacity-0 pointer-events-none md:inset-x-auto md:bottom-24 md:left-6 md:mx-0 md:max-w-[320px]"
+    >
+      <div class="relative flex items-start gap-3 rounded-2xl border border-gold/40 bg-card/95 p-3 pr-8 shadow-divine backdrop-blur-md">
+        <div class="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-full bg-saffron/15 text-primary">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        </div>
+        <div class="min-w-0 text-left">
+          <p id="toast-buyer" class="kn-label text-xs font-semibold text-secondary">ಮಂಜುನಾಥ್ ಗೌಡ (ಬೆಂಗಳೂರು)</p>
+          <p class="kn-label mt-0.5 text-[11px] text-muted-foreground">ಈಗಷ್ಟೇ ಕನ್ನಡ ವೇದ + ಪುರಾಣ Collection ಖರೀದಿಸಿದ್ದಾರೆ</p>
+          <p class="kn-label mt-1 inline-flex items-center gap-1 text-[10px] font-medium text-primary">
+            <svg class="h-3 w-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+            <span id="toast-time">Verified &middot; 2 ನಿಮಿಷಗಳ ಹಿಂದೆ</span>
+          </p>
+        </div>
+        <button
+          type="button"
+          id="toast-dismiss"
+          aria-label="Dismiss notification"
+          class="absolute right-2 top-2 rounded-full p-1 text-muted-foreground hover:bg-muted"
+        >
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 13. STICKY BOTTOM BAR (ANDROID + DESKTOP) -->
+    <div class="fixed inset-x-0 bottom-0 z-50 border-t border-gold/35 bg-card/95 px-3 py-2.5 shadow-divine backdrop-blur-md sm:px-5">
+      <div class="mx-auto flex max-w-4xl items-center justify-between md:justify-center gap-3 md:gap-8">
+        <div class="md:flex md:items-center md:gap-3">
+          <p class="kn-label text-[11px] font-semibold text-muted-foreground">ಇವತ್ತು ಮಾತ್ರ</p>
+          <p class="font-serif text-2xl font-bold text-secondary md:text-3xl leading-tight">
+            ₹199 <span class="font-sans text-sm font-normal text-muted-foreground line-through md:text-base">₹3,999</span>
+          </p>
+        </div>
+
+        <div class="hidden md:flex items-center gap-1.5">
+          <div class="flex flex-col items-center rounded-lg bg-temple px-2.5 py-1.5 font-mono text-sm font-bold text-gold-bright">
+            <span class="js-cd-hrs">03</span>
+          </div>
+          <span class="font-bold text-secondary">:</span>
+          <div class="flex flex-col items-center rounded-lg bg-temple px-2.5 py-1.5 font-mono text-sm font-bold text-gold-bright">
+            <span class="js-cd-min">59</span>
+          </div>
+          <span class="font-bold text-secondary">:</span>
+          <div class="flex flex-col items-center rounded-lg bg-temple px-2.5 py-1.5 font-mono text-sm font-bold text-gold-bright">
+            <span class="js-cd-sec">55</span>
+          </div>
+        </div>
+
+        <button type="button" data-open-checkout class="cta-btn inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-full px-6 py-2.5 text-sm font-bold text-cream sm:px-7">
+          Buy Now
+          <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+
+  </main>
+
+  <script>
+    (function () {
+      // SuperProfile Checkout URL (Replace with your Kannada SuperProfile link when ready)
+      const CHECKOUT_URL = 'https://superprofile.bio/vp/CjGGR8go';
+
+      // 1. Populate all 18 Mahapuranas (Kannada + natural modern terms)
+      const puranas = [
+        { num: 1, name: 'ಬ್ರಹ್ಮ ಪುರಾಣ (Brahma Purana)', desc: 'ಬ್ರಹ್ಮದೇವರಿಂದ ವಿಶ್ವದ ಸೃಷ್ಟಿ, ಪವಿತ್ರ ಭೂಗೋಳ ಮತ್ತು ತೀರ್ಥಯಾತ್ರಾ ಕ್ಷೇತ್ರಗಳ ವಿವರ.' },
+        { num: 2, name: 'ಪದ್ಮ ಪುರಾಣ (Padma Purana)', desc: 'ಸೃಷ್ಟಿಯ ಕಮಲ — ವಿಷ್ಣುವಿನ ಕಥೆಗಳು, ಪವಿತ್ರ ನದಿಗಳು ಮತ್ತು ತೀರ್ಥಕ್ಷೇತ್ರಗಳ ಮಹಿಮೆ.' },
+        { num: 3, name: 'ವಿಷ್ಣು ಪುರಾಣ (Vishnu Purana)', desc: 'ವಿಷ್ಣುವಿನ ಅವತಾರಗಳು, ರಾಜವಂಶಗಳು ಮತ್ತು ವಿಶ್ವದ ಧರ್ಮ ವ್ಯವಸ್ಥೆ.' },
+        { num: 4, name: 'ಶಿವ ಪುರಾಣ (Shiva Purana)', desc: 'ಭಗವಾನ್ ಶಿವನ ಮಹಿಮೆ, ಜ್ಯೋತಿರ್ಲಿಂಗಗಳು ಮತ್ತು ಮಹಾದೇವನ ಭಕ್ತಿ ಮಾರ್ಗ.' },
+        { num: 5, name: 'ಭಾಗವತ ಪುರಾಣ (Bhagavata Purana)', desc: 'ಶ್ರೀಕೃಷ್ಣನ ದಿವ್ಯ ಜೀವನ — ಭಕ್ತಿ, ಲೀಲೆಗಳು ಮತ್ತು ಶ್ರೇಷ್ಠ ಪ್ರೇಮ ಮಾರ್ಗ.' },
+        { num: 6, name: 'ನಾರದ ಪುರಾಣ (Narada Purana)', desc: 'ಭಕ್ತಿ, ಸಂಗೀತ, ಮಂತ್ರಗಳು ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಸಾಧನೆಯ ಬಗ್ಗೆ ನಾರದ ಮುನಿಗಳ ಉಪದೇಶಗಳು.' },
+        { num: 7, name: 'ಮಾರ್ಕಂಡೇಯ ಪುರಾಣ (Markandeya Purana)', desc: 'ದೇವಿ ಮಹಾತ್ಮ್ಯೆಯನ್ನು ಒಳಗೊಂಡಿದೆ — ಜಗನ್ಮಾತೆಯ ಪರಮ ಶಕ್ತಿಯ ವರ್ಣನೆ.' },
+        { num: 8, name: 'ಅಗ್ನಿ ಪುರಾಣ (Agni Purana)', desc: 'ಪೂಜಾ ವಿಧಿವಿಧಾನಗಳು, ಜ್ಯೋತಿಷ್ಯ, ಆಯುರ್ವೇದ, ವಾಸ್ತು ಮತ್ತು ಯುದ್ಧ ಸಂಪ್ರದಾಯಗಳ ವಿಶ್ವಕೋಶ.' },
+        { num: 9, name: 'ಭವಿಷ್ಯ ಪುರಾಣ (Bhavishya Purana)', desc: 'ಭವಿಷ್ಯದ ಮುನ್ಸೂಚನೆಗಳು, ಸೂರ್ಯ ಉಪಾಸನೆ ಮತ್ತು ಧಾರ್ಮಿಕ ಭವಿಷ್ಯವಾಣಿಗಳು.' },
+        { num: 10, name: 'ಬ್ರಹ್ಮವೈವರ್ತ ಪುರಾಣ (Brahmavaivarta Purana)', desc: 'ರಾಧಾ-ಕೃಷ್ಣರ ದಿವ್ಯ ಪ್ರೇಮ ಮತ್ತು ವಿಶ್ವದಲ್ಲಿ ದೇವಿಯ ಪಾತ್ರ.' },
+        { num: 11, name: 'ಲಿಂಗ ಪುರಾಣ (Linga Purana)', desc: 'ಶಿವಲಿಂಗದ ಪವಿತ್ರ ಸಂಕೇತ ಮತ್ತು ಯೋಗ ತತ್ವಶಾಸ್ತ್ರ.' },
+        { num: 12, name: 'ವರಾಹ ಪುರಾಣ (Varaha Purana)', desc: 'ಭೂಮಿಯನ್ನು ಎತ್ತಿ ರಕ್ಷಿಸಿದ ವಿಷ್ಣುವಿನ ವರಾಹ ಅವತಾರ — ಪವಿತ್ರ ವ್ರತಗಳು ಮತ್ತು ತೀರ್ಥಕ್ಷೇತ್ರಗಳು.' },
+        { num: 13, name: 'ಸ್ಕಂದ ಪುರಾಣ (Skanda Purana)', desc: 'ಅತ್ಯಂತ ದೊಡ್ಡ ಪುರಾಣ — ಕಾರ್ತಿಕೇಯನ ಕಥೆಗಳು, ಪವಿತ್ರ ಕ್ಷೇತ್ರಗಳು ಮತ್ತು ಶಿವಭಕ್ತಿ.' },
+        { num: 14, name: 'ವಾಮನ ಪುರಾಣ (Vamana Purana)', desc: 'ಬಲಿ ಚಕ್ರವರ್ತಿಯ ಗರ್ವವನ್ನು ಅಡಗಿಸಿದ ವಿಷ್ಣುವಿನ ವಾಮನ ಅವತಾರ — ವಿನಯ ಮತ್ತು ಧರ್ಮದ ಪಾಠಗಳು.' },
+        { num: 15, name: 'ಕೂರ್ಮ ಪುರಾಣ (Kurma Purana)', desc: 'ವಿಷ್ಣುವಿನ ಕೂರ್ಮ (ಆಮೆ) ಅವತಾರ, ಸಮುದ್ರ ಮಂಥನ ಮತ್ತು ಯೋಗ ಜ್ಞಾನ.' },
+        { num: 16, name: 'ಮತ್ಸ್ಯ ಪುರಾಣ (Matsya Purana)', desc: 'ಸೃಷ್ಟಿಯನ್ನು ರಕ್ಷಿಸಿದ ಮತ್ಸ್ಯ ಅವತಾರ — ದೇವಸ್ಥಾನದ ವಾಸ್ತುಶಿಲ್ಪ ಮತ್ತು ರಾಜಧರ್ಮ.' },
+        { num: 17, name: 'ಗರುಡ ಪುರಾಣ (Garuda Purana)', desc: 'ಮರಣಾನಂತರದ ಆತ್ಮದ ಪಯಣ, ಕರ್ಮ, ಪುನರ್ಜನ್ಮ ಮತ್ತು ಅಗಲಿದವರಿಗಾಗಿ ಮಾಡುವ ವಿಧಿವಿಧಾನಗಳು.' },
+        { num: 18, name: 'ಬ್ರಹ್ಮಾಂಡ ಪುರಾಣ (Brahmanda Purana)', desc: 'ಬ್ರಹ್ಮಾಂಡದ ಸೃಷ್ಟಿ ವಿಜ್ಞಾನ ಮತ್ತು ಪವಿತ್ರ ಲಲಿತಾ ಸಹಸ್ರನಾಮವನ್ನು ಒಳಗೊಂಡಿದೆ.' },
+      ];
+
+      const puranasList = document.getElementById('puranas-list');
+      if (puranasList) {
+        puranasList.innerHTML = puranas.map(function (p) {
+          return (
+            '<div class="grid grid-cols-1 gap-1.5 px-4 py-4 transition-colors hover:bg-ivory/80 sm:grid-cols-12 sm:items-center sm:gap-3">' +
+              '<div class="flex items-center gap-2.5 sm:col-span-5">' +
+                '<span class="inline-grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/25 font-mono text-xs font-bold text-secondary">' + p.num + '</span>' +
+                '<span class="kn-subhead font-serif text-base font-bold text-secondary">' + p.name + '</span>' +
+              '</div>' +
+              '<p class="kn-text pl-8 text-xs text-muted-foreground sm:col-span-7 sm:pl-0 sm:text-sm">' + p.desc + '</p>' +
+            '</div>'
+          );
+        }).join('');
+      }
+
+      // 2. Interactive FAQ Accordion (first open by default)
+      const faqs = [
+        {
+          q: 'ಇದು ಪ್ರಿಂಟ್ ಪುಸ್ತಕನಾ ಅಥವಾ Digital PDF ಆ?',
+          a: 'ಇದು 100% Digital PDF Collection. Payment ಆದ ತಕ್ಷಣ ನಿಮಗೆ ಪ್ರೀಮಿಯಂ ಕನ್ನಡ PDF ಫೈಲ್‌ಗಳು ಸಿಗುತ್ತವೆ — ಯಾವುದೇ Physical ಪುಸ್ತಕ ಕಳಿಸಲಾಗುವುದಿಲ್ಲ.',
+        },
+        {
+          q: 'ಪುಸ್ತಕಗಳು ನನಗೆ ಹೇಗೆ ಸಿಗುತ್ತವೆ?',
+          a: 'Payment ಕಂಪ್ಲೀಟ್ ಆದ ತಕ್ಷಣ Instant Download ಲಿಂಕ್ ಸ್ಕ್ರೀನ್ ಮೇಲೆ ಮತ್ತು ನಿಮ್ಮ Email ಗೆ ಬರುತ್ತೆ. ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ Phone, Tablet ಅಥವಾ Laptop ನಲ್ಲಿ ಸೇವ್ ಮಾಡಿಕೊಳ್ಳಬಹುದು.',
+        },
+        {
+          q: 'ನಾನು ನನ್ನ Mobile ಫೋನ್‌ನಲ್ಲಿ ಓದಬಹುದಾ?',
+          a: 'ಖಂಡಿತ! ಎಲ್ಲಾ PDF ಗಳು Mobile-Friendly ಆಗಿವೆ. ಯಾವುದೇ Android, iPhone, Tablet ಅಥವಾ Laptop ನಲ್ಲಿ ತುಂಬಾ ಕ್ಲಿಯರ್ ಆಗಿ ಓದಬಹುದು.',
+        },
+        {
+          q: 'ಇದು Lifetime Access ಆ? ಪ್ರತಿ ತಿಂಗಳು ದುಡ್ಡು ಕಟ್ಟಬೇಕಾ?',
+          a: 'ಇಲ್ಲ, ಒಮ್ಮೆ ಮಾತ್ರ ₹199 ಪೇ ಮಾಡಿದ್ರೆ ಸಾಕು. ಯಾವುದೇ Monthly Subscription ಇಲ್ಲ — ಫೈಲ್‌ಗಳು ಜೀವನಪೂರ್ತಿ ನಿಮ್ಮದೇ.',
+        },
+        {
+          q: 'ಎಲ್ಲಾ ವೇದಗಳು ಮತ್ತು ಪುರಾಣಗಳು ಕನ್ನಡದಲ್ಲೇ ಇರುತ್ತವಾ?',
+          a: 'ಹೌದು! 4 ವೇದಗಳು, 18 ಮಹಾಪುರಾಣಗಳು ಮತ್ತು 3 Bonus Ebooks — ಎಲ್ಲವೂ ಸುಲಭವಾಗಿ ಓದಿ ಅರ್ಥ ಮಾಡಿಕೊಳ್ಳುವ ಕನ್ನಡ PDF ರೂಪದಲ್ಲಿವೆ.',
+        },
+        {
+          q: 'Payment ಆದ ಮೇಲೆ ಎಷ್ಟು ಹೊತ್ತಲ್ಲಿ Access ಸಿಗುತ್ತೆ?',
+          a: 'ಕೆಲವೇ ಸೆಕೆಂಡುಗಳಲ್ಲಿ! Payment ಆದ ತಕ್ಷಣವೇ Email ಮತ್ತು ಸ್ಕ್ರೀನ್ ಮೇಲೆ Download Access ಸಿಗುತ್ತೆ.',
+        },
+      ];
+
+      let openFaqIdx = 0;
+      const faqList = document.getElementById('faq-list');
+
+      function renderFaqs() {
+        if (!faqList) return;
+        faqList.innerHTML = faqs.map(function (item, idx) {
+          const isOpen = openFaqIdx === idx;
+          return (
+            '<button type="button" data-faq-idx="' + idx + '" aria-expanded="' + isOpen + '" class="block w-full rounded-2xl border ' + (isOpen ? 'border-gold' : 'border-border') + ' bg-card p-5 text-left shadow-card-soft transition-all hover:border-gold/70">' +
+              '<div class="flex items-center justify-between gap-4">' +
+                '<span class="kn-subhead font-semibold text-secondary text-sm sm:text-base">' + item.q + '</span>' +
+                '<svg class="h-5 w-5 shrink-0 text-primary transition-transform duration-200 ' + (isOpen ? 'rotate-180' : '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>' +
+              '</div>' +
+              (isOpen ? '<p class="kn-text mt-3 text-sm text-muted-foreground">' + item.a + '</p>' : '') +
+            '</button>'
+          );
+        }).join('');
+      }
+
+      if (faqList) {
+        faqList.addEventListener('click', function (e) {
+          const btn = e.target.closest('[data-faq-idx]');
+          if (!btn) return;
+          const idx = Number(btn.getAttribute('data-faq-idx'));
+          openFaqIdx = openFaqIdx === idx ? -1 : idx;
+          renderFaqs();
+        });
+        renderFaqs();
+      }
+
+      // 3. Synchronized 4-Hour Countdown Timer
+      const DURATION_MS = 4 * 60 * 60 * 1000 - 5000; // 03:59:55
+      let endTime = Date.now() + DURATION_MS;
+      try {
+        const saved = localStorage.getItem('vedic_kn_offer_end_ts');
+        if (saved && Number(saved) > Date.now() + 60000) {
+          endTime = Number(saved);
+        } else {
+          localStorage.setItem('vedic_kn_offer_end_ts', String(endTime));
+        }
+      } catch (err) {}
+
+      function pad(n) {
+        return String(n).padStart(2, '0');
+      }
+
+      function tickCountdown() {
+        let diff = Math.max(0, Math.floor((endTime - Date.now()) / 1000));
+        if (diff === 0) {
+          endTime = Date.now() + DURATION_MS;
+          diff = Math.floor(DURATION_MS / 1000);
+        }
+        const hrs = Math.floor(diff / 3600);
+        const mins = Math.floor((diff % 3600) / 60);
+        const secs = diff % 60;
+
+        document.querySelectorAll('.js-cd-hrs').forEach(function (el) { el.textContent = pad(hrs); });
+        document.querySelectorAll('.js-cd-min').forEach(function (el) { el.textContent = pad(mins); });
+        document.querySelectorAll('.js-cd-sec').forEach(function (el) { el.textContent = pad(secs); });
+      }
+      tickCountdown();
+      setInterval(tickCountdown, 1000);
+
+      // 4. Subtle Rising Golden Hero Particles
+      const particlesWrap = document.getElementById('hero-particles');
+      if (particlesWrap) {
+        for (let i = 0; i < 16; i++) {
+          const dot = document.createElement('span');
+          dot.className = 'hero-particle';
+          const size = 3 + (i % 4) * 2;
+          dot.style.width = size + 'px';
+          dot.style.height = size + 'px';
+          dot.style.left = ((i * 7 + 5) % 94) + '%';
+          dot.style.bottom = (-10 - (i % 5) * 8) + 'px';
+          dot.style.animationDuration = (9 + (i % 6) * 2.5) + 's';
+          dot.style.animationDelay = ((i * 0.9) % 8) + 's';
+          particlesWrap.appendChild(dot);
+        }
+      }
+
+      // 5. Live Social Proof Purchase Toast (16 verified Karnataka buyers)
+      const buyers = [
+        { name: 'ಮಂಜುನಾಥ್ ಗೌಡ', city: 'ಬೆಂಗಳೂರು', time: '2 ನಿಮಿಷಗಳ ಹಿಂದೆ' },
+        { name: 'ರಮೇಶ್ ಕುಲಕರ್ಣಿ', city: 'ಮೈಸೂರು', time: '5 ನಿಮಿಷಗಳ ಹಿಂದೆ' },
+        { name: 'ಸುನೀತಾ ಭಟ್', city: 'ಮಂಗಳೂರು', time: '8 ನಿಮಿಷಗಳ ಹಿಂದೆ' },
+        { name: 'ವಿಕ್ರಮ್ ಪಾಟೀಲ್', city: 'ಹುಬ್ಬಳ್ಳಿ', time: '12 ನಿಮಿಷಗಳ ಹಿಂದೆ' },
+        { name: 'ದೀಪಾ ಶೆಟ್ಟಿ', city: 'ಉಡುಪಿ', time: '15 ನಿಮಿಷಗಳ ಹಿಂದೆ' },
+        { name: 'ಕಿರಣ್ ನಾಯಕ್', city: 'ಶಿವಮೊಗ್ಗ', time: '19 ನಿಮಿಷಗಳ ಹಿಂದೆ' },
+        { name: 'ಕಾವ್ಯಾ ಜೋಶಿ', city: 'ಧಾರವಾಡ', time: '23 ನಿಮಿಷಗಳ ಹಿಂದೆ' },
+        { name: 'ಅರುಣ್ ಕುಮಾರ್', city: 'ತುಮಕೂರು', time: '27 ನಿಮಿಷಗಳ ಹಿಂದೆ' },
+        { name: 'ಪೂಜಾ ದೇಶಪಾಂಡೆ', city: 'ಬೆಳಗಾವಿ', time: '32 ನಿಮಿಷಗಳ ಹಿಂದೆ' },
+        { name: 'ರೋಹಿತ್ ರಾವ್', city: 'ದಾವಣಗೆರೆ', time: '36 ನಿಮಿಷಗಳ ಹಿಂದೆ' },
+        { name: 'ಲಕ್ಷ್ಮಿ ಹೆಗ್ಡೆ', city: 'ಹಾಸನ', time: '41 ನಿಮಿಷಗಳ ಹಿಂದೆ' },
+        { name: 'ಸುರೇಶ್ ಬಾಬು', city: 'ಮಂಡ್ಯ', time: '47 ನಿಮಿಷಗಳ ಹಿಂದೆ' },
+        { name: 'ಶ್ರುತಿ ಕಾಮತ್', city: 'ಚಿಕ್ಕಮಗಳೂರು', time: '52 ನಿಮಿಷಗಳ ಹಿಂದೆ' },
+        { name: 'ನವೀನ್ ರೆಡ್ಡಿ', city: 'ಬಳ್ಳಾರಿ', time: '58 ನಿಮಿಷಗಳ ಹಿಂದೆ' },
+        { name: 'ಭಾಗ್ಯಶ್ರೀ ಪಾಟೀಲ್', city: 'ಕಲಬುರಗಿ', time: '1 ಗಂಟೆಯ ಹಿಂದೆ' },
+        { name: 'ಪ್ರವೀಣ್ ಆಚಾರ್ಯ', city: 'ಚಿತ್ರದುರ್ಗ', time: '1 ಗಂಟೆಯ ಹಿಂದೆ' },
+      ];
+
+      const toastEl = document.getElementById('social-proof-toast');
+      const toastBuyer = document.getElementById('toast-buyer');
+      const toastTime = document.getElementById('toast-time');
+      const toastDismiss = document.getElementById('toast-dismiss');
+      let toastIdx = 0;
+      let toastDismissed = false;
+
+      function cycleToast() {
+        if (toastDismissed || !toastEl) return;
+        const b = buyers[toastIdx];
+        if (toastBuyer) toastBuyer.textContent = b.name + ' (' + b.city + ')';
+        if (toastTime) toastTime.textContent = 'Verified · ' + b.time;
+
+        toastEl.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+        toastEl.classList.add('opacity-100', 'translate-y-0');
+
+        setTimeout(function () {
+          if (toastDismissed || !toastEl) return;
+          toastEl.classList.remove('opacity-100', 'translate-y-0');
+          toastEl.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+          toastIdx = (toastIdx + 1) % buyers.length;
+          setTimeout(cycleToast, 6000);
+        }, 4500);
+      }
+
+      if (toastDismiss) {
+        toastDismiss.addEventListener('click', function () {
+          toastDismissed = true;
+          if (toastEl) toastEl.classList.add('hidden');
+        });
+      }
+      setTimeout(cycleToast, 4000);
+
+      // 6. Direct SuperProfile Checkout Redirect
+      document.querySelectorAll('[data-open-checkout]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          window.location.href = CHECKOUT_URL;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
