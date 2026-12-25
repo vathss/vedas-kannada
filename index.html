@@ -80,6 +80,12 @@
       word-break: break-word;
     }
 
+    .kn-hero-title {
+      letter-spacing: 0 !important;
+      line-height: 1.28 !important;
+      word-break: break-word;
+    }
+
     .kn-heading {
       letter-spacing: 0 !important;
       line-height: 1.32 !important;
@@ -252,7 +258,7 @@
       <!-- Rising golden particles container -->
       <div id="hero-particles" class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true"></div>
 
-      <div class="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-y-6 gap-x-10 px-4 pt-4 pb-12 sm:px-6 md:pt-8 md:pb-14 lg:grid-cols-12 lg:gap-x-12 lg:gap-y-4">
+      <div class="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-y-4 gap-x-10 px-4 pt-4 pb-12 sm:px-6 md:pt-8 md:pb-14 lg:grid-cols-12 lg:gap-x-12 lg:gap-y-4">
 
         <!-- A. HERO BADGES + TITLE (Top on Mobile & Top-Left on Desktop) -->
         <div class="lg:col-span-7 lg:col-start-1 lg:row-start-1 text-center lg:text-left lg:self-end">
@@ -265,10 +271,9 @@
             </span>
           </div>
 
-          <h1 class="kn-heading mt-4 font-serif text-[2rem] font-bold text-cream sm:text-5xl lg:text-[3.2rem]">
-            <span class="block">ಸನಾತನ ಧರ್ಮದ</span>
-            <span class="block"><span class="text-gold-gradient">ಅಮೂಲ್ಯ ಜ್ಞಾನ,</span></span>
-            <span class="block">ಈಗ ನಿಮ್ಮ ಮನೆಯಲ್ಲೇ!</span>
+          <h1 class="kn-hero-title mt-4 flex flex-col gap-1.5 sm:gap-2 font-serif text-[clamp(1.35rem,5.1vw,2.2rem)] font-bold text-cream sm:text-[2.65rem] lg:text-[3.05rem]">
+            <span class="block whitespace-nowrap">ಸನಾತನ ಧರ್ಮದ ಅಮೂಲ್ಯ ಜ್ಞಾನ,</span>
+            <span class="block whitespace-nowrap"><span class="text-gold-gradient">ಈಗ ನಿಮ್ಮ ಮನೆಯಲ್ಲೇ!</span></span>
           </h1>
         </div>
 
