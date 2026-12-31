@@ -246,6 +246,11 @@
           <span class="text-gold/80">:</span>
           <span class="js-cd-sec">55</span>
         </div>
+
+        <span class="kn-label hidden sm:inline-flex items-center gap-1.5 rounded-full border border-emerald-400/40 bg-emerald-950/60 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-200 whitespace-nowrap">
+          <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+          ಕಳೆದ 1 ಗಂಟೆಯಲ್ಲಿ <strong class="js-hourly-sales font-bold text-emerald-100">9</strong> ಖರೀದಿ
+        </span>
       </div>
     </div>
 
@@ -262,12 +267,19 @@
 
         <!-- A. HERO BADGES + TITLE (Top on Mobile & Top-Left on Desktop) -->
         <div class="lg:col-span-7 lg:col-start-1 lg:row-start-1 text-center lg:text-left lg:self-end">
-          <div class="flex items-center justify-center lg:justify-start">
-            <span class="kn-label inline-flex items-center gap-2 rounded-full border border-gold/45 bg-saffron/20 px-4 py-1.5 text-xs font-semibold text-gold-bright">
+          <div class="flex flex-wrap items-center justify-center gap-2 lg:justify-start">
+            <span class="kn-label inline-flex items-center gap-1.5 rounded-full border border-gold/45 bg-saffron/20 px-3 py-1 text-[11px] sm:text-xs font-semibold text-gold-bright whitespace-nowrap">
               <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
               </svg>
-              ಕನ್ನಡ Edition (100% ಕನ್ನಡ PDF)
+              ಕನ್ನಡ Edition · 100% ಕನ್ನಡ PDF
+            </span>
+            <span class="kn-label inline-flex items-center gap-1.5 rounded-full border border-emerald-400/40 bg-emerald-950/60 px-3 py-1 text-[11px] sm:text-xs font-semibold text-emerald-200 whitespace-nowrap">
+              <span class="relative flex h-2 w-2 shrink-0">
+                <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+              </span>
+              ಕಳೆದ 1 ಗಂಟೆಯಲ್ಲಿ <strong class="js-hourly-sales font-bold text-emerald-100">9</strong> ಖರೀದಿ
             </span>
           </div>
 
@@ -326,53 +338,79 @@
           </ul>
 
 
-          <!-- Live Demand & Verified Buyer Social Proof Card -->
-          <div class="mx-auto mt-6 max-w-xl rounded-2xl border border-gold/35 bg-gradient-to-br from-maroon-deep/90 via-maroon-deep/80 to-[#24060c]/90 p-3.5 sm:p-4 text-left shadow-divine backdrop-blur-md lg:mx-0">
-            <!-- Top Row: Live Demand -->
+          <!-- Live Demand & Verified Buyer Social Proof Card (Android & Desktop Safe) -->
+          <div class="mx-auto mt-6 w-full max-w-xl rounded-2xl border border-gold/40 bg-gradient-to-br from-[#3d140f]/95 via-[#2c0e0a]/95 to-[#220a07]/95 p-3 sm:p-4 text-left shadow-divine backdrop-blur-md lg:mx-0">
+            <!-- Row 1: Overlapping Avatars + Live Viewers + Hourly Sales Pill -->
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="inline-flex items-center gap-2 text-xs sm:text-[13px] font-medium text-cream/90">
-                <span class="relative flex h-2.5 w-2.5 shrink-0">
-                  <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
-                  <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
-                </span>
-                <span class="kn-label"><strong id="js-live-readers" class="font-bold text-gold-bright">47</strong> ಜನ ಈಗ ಇದನ್ನು ನೋಡುತ್ತಿದ್ದಾರೆ</span>
+              <div class="flex items-center gap-2.5 min-w-0">
+                <div class="flex -space-x-2 shrink-0">
+                  <img src="avatar_ramesh.jpg" alt="Verified reader" class="h-7 w-7 sm:h-8 sm:w-8 rounded-full border-2 border-[#2c0e0a] object-cover ring-1 ring-gold/60" />
+                  <img src="avatar_priya.jpg" alt="Verified reader" class="h-7 w-7 sm:h-8 sm:w-8 rounded-full border-2 border-[#2c0e0a] object-cover ring-1 ring-gold/60" />
+                  <img src="avatar_mahesh.jpg" alt="Verified reader" class="h-7 w-7 sm:h-8 sm:w-8 rounded-full border-2 border-[#2c0e0a] object-cover ring-1 ring-gold/60" />
+                  <img src="avatar_anjali.jpg" alt="Verified reader" class="h-7 w-7 sm:h-8 sm:w-8 rounded-full border-2 border-[#2c0e0a] object-cover ring-1 ring-gold/60" />
+                </div>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-1.5 text-[11px] sm:text-[13px] font-semibold text-cream">
+                    <span class="relative flex h-2 w-2 shrink-0">
+                      <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+                      <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+                    </span>
+                    <span class="kn-label truncate"><strong id="js-live-readers" class="font-bold text-gold-bright">24</strong> ಓದುಗರು ಈಗ ನೋಡುತ್ತಿದ್ದಾರೆ</span>
+                  </div>
+                  <div class="mt-0.5 flex items-center gap-1 text-[10px] sm:text-xs text-cream/85">
+                    <span class="flex items-center text-gold-bright" aria-label="4.9 out of 5 stars">
+                      <svg class="h-3 w-3 fill-current" viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                      <svg class="h-3 w-3 fill-current" viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                      <svg class="h-3 w-3 fill-current" viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                      <svg class="h-3 w-3 fill-current" viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                      <svg class="h-3 w-3 fill-current" viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                    </span>
+                    <span class="kn-label"><strong class="font-bold text-gold-bright">4.9/5</strong> Verified Rating</span>
+                  </div>
+                </div>
               </div>
-              <span class="kn-label inline-flex items-center gap-1 rounded-full border border-gold/30 bg-gold/15 px-2.5 py-0.5 text-[11px] font-semibold text-gold-bright whitespace-nowrap">
-                <svg class="h-3 w-3 shrink-0 text-gold-bright" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 2.5c.3 2.7-1.2 4.7-2.8 6.4-1.4 1.5-2.7 2.9-2.7 5.1a4 4 0 0 0 8 0c0-1.5-.6-2.9-1.5-4 .1 1.3-.5 2.2-1.4 2.7.5-2.2-.3-4.6-2-6.5.9-1 1.9-2.2 2.4-3.7Z"/></svg>
-                ಇಂದು 180+ ಡೌನ್‌ಲೋಡ್
+
+              <span class="kn-label inline-flex items-center gap-1 rounded-full border border-gold/40 bg-saffron/20 px-2.5 py-1 text-[10px] sm:text-[11px] font-bold text-gold-bright whitespace-nowrap shrink-0">
+                <svg class="h-3 w-3 shrink-0 text-gold-bright" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+                <span class="js-hourly-sales">9</span> / ಕಳೆದ 1 ಗಂಟೆ
               </span>
             </div>
 
-            <div class="my-2.5 h-px bg-gradient-to-r from-transparent via-gold/30 to-transparent"></div>
-
-            <!-- Bottom Row: Verified Buyers + Rating -->
-            <div class="flex flex-wrap items-center justify-between gap-3">
-              <div class="flex items-center gap-3">
-                <div class="flex -space-x-2.5 shrink-0">
-                  <img src="avatar_ramesh.jpg" alt="Verified reader" class="h-8 w-8 rounded-full border-2 border-maroon-deep object-cover ring-1 ring-gold/60" />
-                  <img src="avatar_priya.jpg" alt="Verified reader" class="h-8 w-8 rounded-full border-2 border-maroon-deep object-cover ring-1 ring-gold/60" />
-                  <img src="avatar_mahesh.jpg" alt="Verified reader" class="h-8 w-8 rounded-full border-2 border-maroon-deep object-cover ring-1 ring-gold/60" />
-                  <img src="avatar_anjali.jpg" alt="Verified reader" class="h-8 w-8 rounded-full border-2 border-maroon-deep object-cover ring-1 ring-gold/60" />
-                </div>
-                <div>
-                  <div class="flex items-center gap-1.5">
-                    <div class="flex items-center text-gold-bright" aria-label="4.9 out of 5 stars">
-                      <svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
-                      <svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
-                      <svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
-                      <svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
-                      <svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
-                    </div>
-                    <span class="text-xs sm:text-[13px] font-bold text-gold-bright">4.9/5</span>
-                  </div>
-                  <p class="kn-label mt-0.5 text-[11px] sm:text-xs text-cream/85">10,000+ ಸಂತೃಪ್ತ ಕನ್ನಡ ಓದುಗರು</p>
-                </div>
+            <!-- Row 2: 3-Column Hyper-Engaging Stats Strip (Total Sold, Total Reviews, Today's Sold) -->
+            <div class="mt-3 grid grid-cols-3 gap-1.5 sm:gap-2.5 text-center" style="font-family: 'Inter', 'Noto Sans Kannada', sans-serif;">
+              <div class="min-w-0 rounded-xl border border-gold/25 bg-black/25 px-1.5 py-2 sm:px-2.5 sm:py-2.5">
+                <div class="text-sm sm:text-base font-extrabold text-gold-bright leading-tight tracking-tight">12,480+</div>
+                <div class="kn-label mt-0.5 text-[10px] sm:text-[11px] font-medium text-cream/80 leading-snug">ಒಟ್ಟು ಮಾರಾಟ</div>
               </div>
+              <div class="min-w-0 rounded-xl border border-gold/25 bg-black/25 px-1.5 py-2 sm:px-2.5 sm:py-2.5">
+                <div class="text-sm sm:text-base font-extrabold text-gold-bright leading-tight tracking-tight">3,850+</div>
+                <div class="kn-label mt-0.5 text-[10px] sm:text-[11px] font-medium text-cream/80 leading-snug">4.9★ ವಿಮರ್ಶೆಗಳು</div>
+              </div>
+              <div class="min-w-0 rounded-xl border border-emerald-400/30 bg-emerald-950/40 px-1.5 py-2 sm:px-2.5 sm:py-2.5">
+                <div class="text-sm sm:text-base font-extrabold text-emerald-300 leading-tight tracking-tight"><span id="js-today-sold">84</span>+</div>
+                <div class="kn-label mt-0.5 text-[10px] sm:text-[11px] font-medium text-emerald-100/90 leading-snug">ಇಂದು ಮಾರಾಟ</div>
+              </div>
+            </div>
 
-              <span class="inline-flex items-center gap-1 rounded-full border border-emerald-400/30 bg-emerald-500/15 px-2.5 py-1 text-[11px] font-semibold text-emerald-300 whitespace-nowrap">
-                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-                Verified Buyers
+            <!-- Row 3: Live Rotating Recent Download Ticker -->
+            <div class="mt-2.5 flex items-center gap-2 rounded-xl border border-gold/20 bg-black/25 px-2.5 sm:px-3 py-2 text-[11px] sm:text-xs text-cream/90 overflow-hidden">
+              <span class="grid h-4 w-4 shrink-0 place-items-center rounded-full bg-emerald-500/20 text-emerald-300">
+                <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
               </span>
+              <p id="js-recent-ticker" class="kn-label min-w-0 truncate transition-opacity duration-300">
+                <strong class="font-semibold text-gold-bright">ಮಂಜುನಾಥ್ ಗೌಡ</strong> (ಬೆಂಗಳೂರು) ಈಗಷ್ಟೇ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ್ದಾರೆ &middot; 2 ನಿಮಿಷದ ಹಿಂದೆ
+              </p>
+            </div>
+
+            <!-- Row 4: Smart Launch Batch Progress Bar & Remaining Scarcity -->
+            <div class="mt-3">
+              <div class="flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5 text-[11px] sm:text-xs">
+                <span class="kn-label text-cream/85">ಇಂದಿನ ₹199 ವಿಶೇಷ ಬ್ಯಾಚ್: <strong id="js-batch-pct" class="font-bold text-gold-bright">87% ಕ್ಲೈಮ್ ಆಗಿದೆ</strong></span>
+                <span id="js-batch-left" class="kn-label font-semibold text-emerald-300 whitespace-nowrap">ಕೇವಲ 13 ಮಾತ್ರ ಬಾಕಿ</span>
+              </div>
+              <div class="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-[#faf6ee]/15" role="progressbar" aria-valuenow="87" aria-valuemin="0" aria-valuemax="100" aria-label="Today's offer batch claimed">
+                <div id="js-batch-bar" class="h-full rounded-full transition-all duration-700" style="width: 87%; background: linear-gradient(90deg, #E58A28 0%, #F3D27A 55%, #34D399 100%); box-shadow: 0 0 10px rgba(243, 210, 122, 0.45);"></div>
+              </div>
             </div>
           </div>
 
@@ -1315,16 +1353,60 @@
       }
       setTimeout(cycleToast, 11000);
 
-      // Gentle Live Readers Fluctuation (39 - 58)
+      // Smart Live Demand, Rotating Ticker & Capped Scarcity Progress Bar
       var liveEl = document.getElementById('js-live-readers');
       if (liveEl) {
-        var liveCount = 47;
+        var liveCount = 24;
         setInterval(function () {
           var delta = Math.floor(Math.random() * 5) - 2;
-          liveCount = Math.max(39, Math.min(58, liveCount + delta));
+          liveCount = Math.max(19, Math.min(31, liveCount + delta));
           liveEl.textContent = String(liveCount);
         }, 8500);
       }
+
+      var tickerEl = document.getElementById('js-recent-ticker');
+      if (tickerEl) {
+        var tickerItems = [
+          { name: 'ಮಂಜುನಾಥ್ ಗೌಡ', city: 'ಬೆಂಗಳೂರು', time: '2 ನಿಮಿಷದ ಹಿಂದೆ' },
+          { name: 'ಕಾವ್ಯ ಶೆಟ್ಟಿ', city: 'ಮಂಗಳೂರು', time: '4 ನಿಮಿಷದ ಹಿಂದೆ' },
+          { name: 'ಪ್ರವೀಣ್ ಕುಮಾರ್', city: 'ಮೈಸೂರು', time: '6 ನಿಮಿಷದ ಹಿಂದೆ' },
+          { name: 'ಸುಷ್ಮಾ ದೇಶಪಾಂಡೆ', city: 'ಹುಬ್ಬಳ್ಳಿ', time: '9 ನಿಮಿಷದ ಹಿಂದೆ' },
+          { name: 'ರವಿಶಂಕರ್ ಭಟ್', city: 'ಶಿವಮೊಗ್ಗ', time: '11 ನಿಮಿಷದ ಹಿಂದೆ' },
+          { name: 'ದೀಪಾ ನಾಯಕ್', city: 'ತುಮಕೂರು', time: '14 ನಿಮಿಷದ ಹಿಂದೆ' }
+        ];
+        var tIdx = 0;
+        setInterval(function () {
+          tIdx = (tIdx + 1) % tickerItems.length;
+          var item = tickerItems[tIdx];
+          tickerEl.style.opacity = '0';
+          setTimeout(function () {
+            tickerEl.innerHTML = '<strong class="font-semibold text-gold-bright">' + item.name + '</strong> (' + item.city + ') ಈಗಷ್ಟೇ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ್ದಾರೆ &middot; ' + item.time;
+            tickerEl.style.opacity = '1';
+          }, 260);
+        }, 6200);
+      }
+
+      // Smart subtle scarcity nudge (86% -> max 89%, never hits 0)
+      var batchPct = 87;
+      var batchLeft = 13;
+      var batchPctEl = document.getElementById('js-batch-pct');
+      var batchLeftEl = document.getElementById('js-batch-left');
+      var batchBarEl = document.getElementById('js-batch-bar');
+      var hourlyEls = document.querySelectorAll('.js-hourly-sales');
+      var hourlySales = 9;
+      setInterval(function () {
+        if (batchPct < 89 && batchLeft > 11) {
+          batchPct += 1;
+          batchLeft -= 1;
+          hourlySales += 1;
+          if (batchPctEl) batchPctEl.textContent = batchPct + '% ಕ್ಲೈಮ್ ಆಗಿದೆ';
+          if (batchLeftEl) batchLeftEl.textContent = 'ಕೇವಲ ' + batchLeft + ' ಮಾತ್ರ ಬಾಕಿ';
+          if (batchBarEl) batchBarEl.style.width = batchPct + '%';
+          hourlyEls.forEach(function (el) { el.textContent = String(hourlySales); });
+          var todaySoldEl = document.getElementById('js-today-sold');
+          if (todaySoldEl) todaySoldEl.textContent = String(84 + (batchPct - 87));
+        }
+      }, 45000);
 
       // 6. Direct SuperProfile Checkout Redirect
       document.querySelectorAll('[data-open-checkout]').forEach(function (btn) {
